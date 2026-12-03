@@ -4,9 +4,9 @@ Hra v prohlížeči telefonu: aréna s kostlivci kolem vytištěné černobílé
 
 **Hrát:** otevři https://ethermori.github.io/skeleton-ar/ v telefonu (Safari / Chrome) → *Sdílet → Přidat na plochu*.
 
-1. Vytiskni značku arény (v menu hry *tisk značky arény*, černý čtverec 17 × 17 cm, 100 %) a polož ji na stůl.
+1. Vytiskni značku arény (v menu hry *tisk značky arény*, černý čtverec 19 × 19 cm, 100 %) a polož ji na stůl.
 2. Jeden hráč **HOST**, ostatní **PŘIPOJIT** – vymění si kód přes displej a kameru. Všichni na stejné Wi-Fi.
-3. Namiřte kamery na značku (ideálně šikmo shora, 0,5–2 m); aréna (~47 cm) se postaví kolem ní. Joystick = pohyb, **ÚDER** = úder.
+3. Namiřte kamery na značku (shora i z boku od 15°, 0,5–2 m; nejdřív chvíli zvrchu); aréna (~47 cm) se postaví kolem ní. Joystick = pohyb, **ÚDER** = úder.
 
 Celá hra je jeden soubor `index.html` (three.js, jsQR, kostlivec ze Unity Asset Store „Stylized Free Skeleton“,
 animace úderů z „FREE – 32 RPG Animations“). Zdrojový projekt není součástí tohoto repozitáře.
