@@ -8,5 +8,7 @@ Hra v prohlížeči telefonu: aréna s kostlivci kolem vytištěné černobílé
 2. Jeden hráč **HOST**, ostatní **PŘIPOJIT** – vymění si kód přes displej a kameru. Všichni na stejné Wi-Fi.
 3. Namiřte kamery na značku (shora i z boku od 15°, 0,5–2 m; nejdřív chvíli zvrchu); aréna (~70 cm) se postaví kolem ní. Joystick = pohyb, **ÚDER** = úder.
 
+**Katakomby:** na úvodní obrazovce přepni na *Katakomby* a rozlož listy chodeb a místnosti s truhlou (6 listů) ve mřížce ~30 cm. Hra z nich poskládá bludiště s loučemi; nepřátelští kostlivci tě budou chtít zabít, truhlu otevřeš úderem.
+
 Celá hra je jeden soubor `index.html` (three.js, jsQR, kostlivec ze Unity Asset Store „Stylized Free Skeleton“,
 animace úderů z „FREE – 32 RPG Animations“). Zdrojový projekt není součástí tohoto repozitáře.
