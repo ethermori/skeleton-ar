@@ -8,6 +8,8 @@ Hra v prohlížeči telefonu: aréna s kostlivci kolem vytištěné černobílé
 2. Jeden hráč **HOST**, ostatní **PŘIPOJIT** – vymění si kód přes displej a kameru. Všichni na stejné Wi-Fi.
 3. Namiřte kamery na značku (shora i z boku od 15°, 0,5–2 m; nejdřív chvíli zvrchu); aréna (~70 cm) se postaví kolem ní. Joystick = pohyb, **ÚDER** = úder.
 
+**Souboj v aréně:** každý kostlivec má 3 životy (♥♥♥). Po třetím úderu se rozpadne na kosti a do konce kola je venku. Kdo zůstane poslední, tomu se ukáže **VÍTĚZ** a zahraje fanfára. Po pár sekundách začne nové kolo.
+
 **Katakomby:** na úvodní obrazovce přepni na *Katakomby* a rozlož listy chodeb a místnosti s truhlou (6 listů) ve mřížce ~30 cm. Hra z nich poskládá bludiště s loučemi; nepřátelští kostlivci tě budou chtít zabít, truhlu otevřeš úderem.
 
 Celá hra je jeden soubor `index.html` (three.js, jsQR, kostlivec ze Unity Asset Store „Stylized Free Skeleton“,
