@@ -12,7 +12,7 @@ Hra v prohlížeči telefonu: aréna s kostlivci kolem vytištěné černobílé
 
 **Katakomby:** na úvodní obrazovce přepni na *Katakomby* a rozlož listy chodeb a místnosti s truhlou (6 listů) ve mřížce ~30 cm. Hra z nich poskládá bludiště s loučemi; nepřátelští kostlivci tě budou chtít zabít, truhlu otevřeš úderem.
 
-**Závody (1. krok):** na úvodní obrazovce přepni na *Závody* a dej **JET**. Formule na okruhu bez značky a bez kamery, pohled zezadu. Levým palcem zatáčíš, pravým posuvníkem dávkuješ plyn (nahoru) a brzdu (dolů); 📱 zapne řízení náklonem telefonu, 🎥 přepíná kameru. Startovní světla, počítání kol a nejlepší čas. Na počítači šipky nebo WASD.
+**Závody:** na úvodní obrazovce přepni na *Závody*. Jeden hráč dá **HOST** (může jet i sám), ostatní **PŘIPOJIT** a vymění si kód přes kameru (*+ HRÁČ*). Hostitel odstartuje tlačítkem **START** (🏁 = nový závod). Každý řídí svou formuli z pohledu zezadu, auta do sebe narážejí, nahoře je pozice v závodě, na mini-mapě tečky soupeřů. Levým palcem zatáčíš, pravým posuvníkem dávkuješ plyn (nahoru) a brzdu (dolů); 📱 zapne řízení náklonem, 🎥 přepíná kameru. Na počítači šipky nebo WASD.
 
 Celá hra je jeden soubor `index.html` (three.js, jsQR, kostlivec ze Unity Asset Store „Stylized Free Skeleton“,
 animace úderů z „FREE – 32 RPG Animations“). Zdrojový projekt není součástí tohoto repozitáře.
